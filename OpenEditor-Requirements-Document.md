@@ -34,6 +34,7 @@ The researcher then downloads the updated manuscript and can review it before su
 6. User Journey
 
 ![OpenEditor User Journey](https://github.com/user-attachments/assets/081cc3c1-fb2d-477e-8805-be6e6c6b9c0f)
+
 7. Functional Requirements
 Users can upload a manuscript.
 OpenEditor applies the agreed APA 7 formatting.
