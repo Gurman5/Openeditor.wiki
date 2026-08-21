@@ -36,48 +36,48 @@ The researcher then downloads the updated manuscript and can review it before su
 ![OpenEditor User Journey](https://github.com/user-attachments/assets/081cc3c1-fb2d-477e-8805-be6e6c6b9c0f)
 
 7. Functional Requirements
-Users can upload a manuscript.
-OpenEditor applies the agreed APA 7 formatting.
-Common formatting problems such as headings, spacing and paragraph formatting are corrected.
-References and DOIs are checked using Crossref where needed.
-Users can download the processed document.
-Temporary uploaded files are removed after processing.
+- Users can upload a manuscript.
+- OpenEditor applies the agreed APA 7 formatting.
+- Common formatting problems such as headings, spacing and paragraph formatting are corrected.
+- References and DOIs are checked using Crossref where needed.
+- Users can download the processed document.
+- Temporary uploaded files are removed after processing.
 8. Non-Functional Requirements
-The system should be simple and easy to use.
-Uploaded documents should be handled securely.
-Users should be shown progress while their document is being processed.
-Reference checking should not create made-up citation information.
-The system should work reliably with different document layouts.
+- The system should be simple and easy to use.
+- Uploaded documents should be handled securely.
+- Users should be shown progress while their document is being processed.
+- Reference checking should not create made-up citation information.
+- The system should work reliably with different document layouts.
 9. Edge Cases
-The system may also need to deal with:
-Missing or incorrect headings
-Bad paragraph formatting
-Missing or incorrect references
-Images and tables
-Unusual document layouts
-Large manuscripts
-Documents that fail during processing
+- The system may also need to deal with:
+- Missing or incorrect headings
+- Bad paragraph formatting
+- Missing or incorrect references
+- Images and tables
+- Unusual document layouts
+- Large manuscripts
+- Documents that fail during processing
 10. Assumptions and Constraints
-The team will need regular feedback from the client.
-Example manuscripts will be needed for testing.
-The project only has three sprints, so the main OpenEditor features will be prioritised.
-The team expects access to existing CopyBot or related work where available.
-Some requirements still need to be confirmed with the client.
+- The team will need regular feedback from the client.
+- Example manuscripts will be needed for testing.
+- The project only has three sprints, so the main OpenEditor features will be prioritised.
+- The team expects access to existing CopyBot or related work where available.
+- Some requirements still need to be confirmed with the client.
 11. Questions to Confirm
-Which file types should the MVP support?
-Which APA 7 rules should be prioritised?
-Is Crossref checking required in the first MVP?
-What should happen if a document fails to process?
-What is the final word or file-size limit?
-How much of CopyBot can be reused?
-What should officially be considered out of scope?
+- Which file types should the MVP support?
+- Which APA 7 rules should be prioritised?
+- Is Crossref checking required in the first MVP?
+- What should happen if a document fails to process?
+- What is the final word or file-size limit?
+- How much of CopyBot can be reused?
+- What should officially be considered out of scope?
 12. Acceptance Criteria
-The first version of the PRD is ready when:
-The main users are identified.
-The main user journey is clear.
-The main requirements are listed.
-Edge cases and assumptions are documented.
-Anything that still needs client confirmation is clearly marked.
-UX has enough information to start working on the prototype.
+- The first version of the PRD is ready when:
+- The main users are identified.
+- The main user journey is clear.
+- The main requirements are listed.
+- Edge cases and assumptions are documented.
+- Anything that still needs client confirmation is clearly marked.
+- UX has enough information to start working on the prototype.
  
  
