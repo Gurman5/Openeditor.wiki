@@ -32,6 +32,7 @@ A researcher has finished writing a manuscript but the formatting is messy and i
 While OpenEditor is working, the user can see the progress so they know the system has not frozen. Once the document is finished, OpenEditor shows a short summary of what was changed and highlights anything that may still need attention.
 The researcher then downloads the updated manuscript and can review it before submitting it for publication.
 6. User Journey
+
 ![OpenEditor User Journey](https://github.com/user-attachments/assets/081cc3c1-fb2d-477e-8805-be6e6c6b9c0f)
 7. Functional Requirements
 Users can upload a manuscript.
