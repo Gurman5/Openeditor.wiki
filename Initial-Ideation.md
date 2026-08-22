@@ -15,8 +15,8 @@ Concept A follows a simple step-by-step layout. The user moves through each stag
 
 ### Concept A Preview
 
-<img width="1375" height="1226" alt="image" src="https://github.com/user-attachments/assets/05e31642-51af-4912-871e-f2f729f65cb3" />
-<img width="1336" height="1190" alt="image (1)" src="https://github.com/user-attachments/assets/ef30bf24-8752-4a02-938f-6bf8948412e7" />
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/05e31642-51af-4912-871e-f2f729f65cb3" />
+<img width="900" alt="image (1)" src="https://github.com/user-attachments/assets/ef30bf24-8752-4a02-938f-6bf8948412e7" />
 
 
 ### Notes
@@ -41,8 +41,8 @@ Concept B uses more of a dashboard-style layout. The upload section stays on the
 
 ### Concept B Preview
 
-<img width="1371" height="1225" alt="image (2)" src="https://github.com/user-attachments/assets/40b0681b-490d-456a-81d6-7ae7ea227cdd" />
-<img width="1321" height="1236" alt="image (3)" src="https://github.com/user-attachments/assets/9f43cfd3-57e0-4f4e-90c9-27dab6f3a233" />
+<img width="900" alt="image (2)" src="https://github.com/user-attachments/assets/40b0681b-490d-456a-81d6-7ae7ea227cdd" />
+<img width="900" alt="image (3)" src="https://github.com/user-attachments/assets/9f43cfd3-57e0-4f4e-90c9-27dab6f3a233" />
 
 
 
