@@ -34,8 +34,6 @@ While OpenEditor is working, the user can see the progress so they know the syst
 The researcher then downloads the updated manuscript and can review it before submitting it for publication.
 6. User Journey
 
-![OpenEditor User Journey](https://github.com/user-attachments/assets/081cc3c1-fb2d-477e-8805-be6e6c6b9c0f)
-
 ```mermaid
 flowchart TD
     A[Open OpenEditor] --> B[Upload manuscript]
