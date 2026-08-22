@@ -32,7 +32,7 @@ Exact upload or document limits
 A researcher has finished writing a manuscript but the formatting is messy and inconsistent. They open OpenEditor, upload the document, and start the formatting process.
 While OpenEditor is working, the user can see the progress so they know the system has not frozen. Once the document is finished, OpenEditor shows a short summary of what was changed and highlights anything that may still need attention.
 The researcher then downloads the updated manuscript and can review it before submitting it for publication.
-6. User Journey
+## 6. User Journey
 
 ```mermaid
 flowchart TD
