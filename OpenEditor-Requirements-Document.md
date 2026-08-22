@@ -39,10 +39,12 @@ flowchart TD
     A[Open OpenEditor] --> B[Upload manuscript]
     B --> C[Check uploaded file]
     C --> D[Process manuscript]
-    D --> E[Show processing progress]
-    E --> F[Show results summary]
-    F --> G[Show changes and flagged issues]
-    G --> H[Download updated manuscript]
+    D --> E[Check formatting and references]
+    E --> F[Show processing progress]
+    F --> G[Show results summary]
+    G --> H[Show changes and flagged issues]
+    H --> I[Download updated manuscript]
+    I --> J[Remove temporary uploaded file]
 ```
 
 ## 7. Functional Requirements
