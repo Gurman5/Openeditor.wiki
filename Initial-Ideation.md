@@ -1,4 +1,4 @@
-The main user flow is: 
+## Main User Flow
 User opens OpenEditor → uploads their manuscript → OpenEditor checks and processes the document → formatting and references are reviewed → user sees a summary of changes and any flagged issues → user downloads the updated manuscript → temporary file is removed.
 
 -----
