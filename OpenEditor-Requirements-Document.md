@@ -36,6 +36,17 @@ The researcher then downloads the updated manuscript and can review it before su
 
 ![OpenEditor User Journey](https://github.com/user-attachments/assets/081cc3c1-fb2d-477e-8805-be6e6c6b9c0f)
 
+```mermaid
+flowchart TD
+    A[Open OpenEditor] --> B[Upload manuscript]
+    B --> C[Check uploaded file]
+    C --> D[Process manuscript]
+    D --> E[Show processing progress]
+    E --> F[Show results summary]
+    F --> G[Show changes and flagged issues]
+    G --> H[Download updated manuscript]
+```
+
 ## 7. Functional Requirements
 - Users can upload a manuscript.
 - OpenEditor applies the agreed APA 7 formatting.
