@@ -61,13 +61,6 @@ Both concepts match the main user journey in the OpenEditor PRD.
 
 Concept A gives the user a clearer step-by-step experience, while Concept B keeps more information together in a dashboard-style layout.
 
-For both concepts, I think the processing stage should make it clear that OpenEditor is still working. The results screen should also show:
-
-- What was changed
-- Anything that still needs attention
-- An option to download the updated manuscript
-
-Removing the temporary uploaded file happens in the background, so it does not need its own screen in the prototype.
 
 ---
 
