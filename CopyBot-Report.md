@@ -1,7 +1,7 @@
 # CopyBot Report
  
-**Language:** Python
-**Frontend:** HTML
+**Language:** Python 
+**Frontend:** Jinja / HTML + Vanilla js
 **Framework:** Flask
 **Hosted on:** Railway
  
