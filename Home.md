@@ -1,6 +1,6 @@
 # OpenEditor Wiki
 
-OpenEditor is a manuscript formatting tool that helps researchers prepare papers for publication. It automatically checks and corrects APA 7 formatting, references, and structure.
+The OpenEditor Project is a manuscript formatting tool that helps researchers prepare papers for publication. It automatically checks and corrects APA 7 formatting, references, and structure.
 
 ---
 
@@ -23,5 +23,3 @@ OpenEditor is a manuscript formatting tool that helps researchers prepare papers
 4. **[CopyBot Report](CopyBot-Report)** — What CopyBot does today vs. what OpenEditor needs
 
 ---
-
-> *Documentation maintained for the OpenEditor team.*
