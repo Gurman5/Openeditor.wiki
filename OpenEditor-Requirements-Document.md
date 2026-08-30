@@ -1,4 +1,23 @@
+[← Back to Home](Home)
+
 # OpenEditor — Product Requirements Document (PRD)
+
+### Contents
+- [1. Overview](OpenEditor-Requirements-Document#1-overview)
+- [2. Problem Statement](OpenEditor-Requirements-Document#2-problem-statement)
+- [3. Target Users](OpenEditor-Requirements-Document#3-target-users)
+- [4. Scope](OpenEditor-Requirements-Document#4-scope)
+- [5. Main User Scenario](OpenEditor-Requirements-Document#5-main-user-scenario)
+- [6. User Journey](OpenEditor-Requirements-Document#6-user-journey)
+- [7. Functional Requirements](OpenEditor-Requirements-Document#7-functional-requirements)
+- [8. Non-Functional Requirements](OpenEditor-Requirements-Document#8-non-functional-requirements)
+- [9. Edge Cases](OpenEditor-Requirements-Document#9-edge-cases)
+- [10. Assumptions and Constraints](OpenEditor-Requirements-Document#10-assumptions-and-constraints)
+- [11. Questions to Confirm](OpenEditor-Requirements-Document#11-questions-to-confirm)
+- [12. Acceptance Criteria](OpenEditor-Requirements-Document#12-acceptance-criteria)
+
+---
+
 ## 1. Overview
 OpenEditor is a tool that will help people prepare manuscripts for publication. The idea is to let users upload a document, have the system check and improve the formatting, and then download the updated version.
 ## 2. Problem Statement

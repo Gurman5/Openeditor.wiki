@@ -1,3 +1,5 @@
+[← Back to Home](Home)
+
 # CopyBot (copy-editor-ai) — Developer Handbook
 
 > Documentation for the development team inheriting the CopyBot codebase.

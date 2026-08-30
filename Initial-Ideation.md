@@ -1,3 +1,12 @@
+[← Back to Home](Home)
+
+## Contents
+- [Concept A](Initial-Ideation#concept-a)
+- [Concept B](Initial-Ideation#concept-b)
+- [BA Review](Initial-Ideation#ba-review)
+
+---
+
 ## Main User Flow
 User opens OpenEditor → uploads their manuscript → OpenEditor checks and processes the document → formatting and references are reviewed → user sees a summary of changes and any flagged issues → user downloads the updated manuscript → temporary file is removed.
 
