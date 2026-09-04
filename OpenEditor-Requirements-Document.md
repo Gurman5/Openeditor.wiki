@@ -1,7 +1,5 @@
 [← Back to Home](Home)
 
-# OpenEditor — Product Requirements Document (PRD)
-
 ### Contents
 
 - [1. Overview](OpenEditor-Requirements-Document#1-overview)
