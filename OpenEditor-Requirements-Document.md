@@ -324,8 +324,6 @@ These scenarios should be discussed with UX so that the correct messages, warnin
 
 Some decisions still need technical or client confirmation:
 
-- Which Microsoft Word formats can the backend actually support: `.docx`, `.doc`, or both?
-- Is 15,000 words the final manuscript limit?
 - Which APA 7 formatting rules are the highest priority for the MVP?
 - Which formatting problems should be automatically fixed and which should only be flagged?
 - What should happen when Crossref cannot verify a reference or DOI?
