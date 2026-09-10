@@ -115,7 +115,7 @@ The planned stack for the OpenEditor frontend is:
 
 - Flask
 - Jinja2 templates
-- Vanilla JavaScript
+- HTMX + Alpine.js for frontend interactions
 - HTML/CSS
 - Existing document-processing backend where possible
 - Railway for deployment
