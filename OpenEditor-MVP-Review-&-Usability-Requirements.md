@@ -11,6 +11,28 @@ The team has also worked on things like wrong file type handling, Cancel, timeou
 
 ---
 
+## Usability Scenarios
+
+### Normal Upload
+Scenario: A user uploads a valid manuscript
+Expected Result: The user should be able to move through Upload - Checking - Processing - Results - Download without getting confused or stuck.
+
+### Wrong File
+Scenario: A user uploads an unsupported file
+Expected Result: The file should be rejected and the user should clearly understand why
+
+### Cancel Processing
+Scenario: A user decides to cancel while their manuscript is processing
+Expected Result: The user should return to the upload screen without the page getting stuck
+
+### Timeout
+Scenario: The manuscript takes too long to process
+Expected Result: The user should see a clear timeout message and know what they can do next
+
+### Processing Error
+Scenario: Something goes wrong during processing
+Expected Result: The user should see a clear error message instead of a blank or frozen page
+
 ## Proposed Ideas
 
 These are a few ideas that might make OpenEditor easier and more helpful for users. They are just suggestions for now and would need to be checked with the client before we decide to add them to the MVP.
