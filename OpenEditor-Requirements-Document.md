@@ -316,7 +316,7 @@ These scenarios should be discussed with UX so that the correct messages, warnin
 - OpenEditor will not keep a permanent history of uploaded manuscripts for the MVP.
 - Only one manuscript will be processed at a time.
 - Some features, such as cancelling processing, depend on what the existing backend can technically support.
-- The frontend is planned to use Flask, Jinja2 and vanilla JavaScript and be deployed through Railway.
+- The frontend is planned to use Flask, Jinja2, HTMX and Alpine.js, and be deployed through Railway.
 
 ---
 
