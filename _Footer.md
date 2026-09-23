@@ -1,1 +1,1 @@
-*OpenEditor Wiki — [Home](Home) · [Overview](Overview) · [PRD](OpenEditor-Requirements-Document) · [Initial Ideation](Initial-Ideation) · [CopyBot Report](CopyBot-Report)*
+*OpenEditor Wiki — [Home](Home) · [Product & UX](Home#product--ux) · [Technical Reference](Home#technical-reference) · [Research & Decisions](Home#research--decisions)*

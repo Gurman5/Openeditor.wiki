@@ -1,3 +1,5 @@
+[← Back to Home](Home)
+
 # Z-02: Upload error copy deck
 
 All errors show as inline red text on the Upload screen. No separate error page. Continue stays disabled until a valid file is loaded.

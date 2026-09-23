@@ -1,3 +1,5 @@
+[← Back to Home](Home)
+
 # Z-01: OpenEditor IA Diagram (Concept A)
 
 Four canonical screens: Upload, Processing, Results, Download. Checking is a sub-state of Processing, so the progress indicator reads STEP 1 to 4 OF 4. No paywall screen: members enter free via MemberPress, non-members pay \~$5 AUD before reaching the tool.

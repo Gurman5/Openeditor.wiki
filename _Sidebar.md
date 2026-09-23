@@ -2,17 +2,27 @@
 
 **Start Here**
 * [Home](Home)
-* [Overview — Developer Handbook](Overview)
-
-**Product**
 * [Requirements (PRD)](OpenEditor-Requirements-Document)
-* [Initial Ideation](Initial-Ideation)
+* [User Flow](OpenEditor-User-Flow)
+* [Developer Overview](Overview)
 
-**Reference**
+**Product & UX**
+* [Initial Ideation](Initial-Ideation)
+* [MVP Review & Usability Requirements](OpenEditor-MVP-Review-&-Usability-Requirements)
+* [Copy Deck](OpenEditor-Copy-Deck)
+* [Copy Sheet & Accessibility](Z‐08-Copy-Sheet-and-Accessibility)
+
+**Technical Reference**
 * [CopyBot Report](CopyBot-Report)
+* [API Decisions](<API-Decisions-(sign‐off)>)
+* [IA Diagram](Z‐01-IA-Diagram)
+
+**Research & Decisions**
+* [MemberPress Redirect Research](MemberPress-Redirect-After-Payment-Research)
+* [Upload Error Copy](Z‐02-Upload-Error-Copy)
 
 ---
-<details><summary>Overview Sections</summary>
+<details><summary>Developer Overview Sections</summary>
 
 * [1. Codebase Overview](Overview#1-codebase-overview)
 * [2. Processing Pipeline](Overview#2-processing-pipeline-flow)

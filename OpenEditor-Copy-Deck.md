@@ -1,3 +1,5 @@
+[← Back to Home](Home)
+
 ## Purpose
 This page lists the text that users will see when they use OpenEditor. It covers the upload page, error messages, processing, results, downloading and the main buttons.
 

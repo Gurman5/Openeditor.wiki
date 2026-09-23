@@ -1,3 +1,5 @@
+[← Back to Home](Home)
+
 # API Decisions (sign-off)
 
 Decisions below need explicit client (Joey) sign-off before shipping. See the full technical contract: [docs/api-contract.md](https://github.com/Well-0/Openeditor/blob/main/docs/api-contract.md)
