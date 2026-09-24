@@ -1,7 +1,8 @@
 [← Back to Home](Home)
 
-## Purpose
-I looked into how MemberPress handles redirects after a user gets access or completes the registration/payment process. The main question is whether we can send users to OpenEditor using the existing MemberPress setup instead of building a separate payment system inside OpenEditor.
+## Home URL
+
+https://memberpress.com/docs/developer-tools-actions/
 
 -----
 
