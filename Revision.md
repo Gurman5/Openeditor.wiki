@@ -1,6 +1,6 @@
 [← Back to Home](Home)
 
-# OpenEditor - Handbook (Proposed Revision)
+# OpenEditor — Developer Handbook (Proposed Revision)
 
 > Documentation for the team building OpenEditor on top of the CopyBot codebase.
 > Covers the target architecture, the revised processing pipeline, the Track C/D
@@ -107,16 +107,78 @@ Deleted: `canonical_jultp_template.py`, `jutlp_guidelines.py`, `jutlp_editorial_
 
 ```mermaid
 graph TD
-    U[Upload .docx] --> G[Guards: type, size, words]
-    G --> N[Phase 0 Normalise]
-    N --> P1{Phase 1 parallel}
-    P1 --> AV[apa7_validator]
-    P1 --> RC[reference_checker · CrossRef]
-    AV --> AI[prompt_builder → llm_client<br/>APA editorial review]
-    RC --> AI
-    AI --> ASM[generate_commented_docx<br/>+ APA front-page pass]
-    ASM --> C[Sequential passes<br/>headings→spelling→refs-style sweep]
-    C --> R[Reference cluster<br/>format→DOI→indent→font→order]
-    R --> F[Finalise: links, markup view, renumber]
-    F --> D[Download reviewed .docx<br/>comments + tracked changes]
+    U[User uploads .docx] --> AUTH{Auth gate<br/>APP_PASSWORD}
+    AUTH --> GUARD[Guards: .docx check,<br/>MAX_UPLOAD_MB, MAX_WORD_COUNT]
+    GUARD --> SESS[(session_id registered<br/>background thread started)]
+    SESS --> POLL[Client polls /api/results]
+
+    subgraph P0["Phase 0 · Normalisation"]
+        NORM[normalise_docx<br/>strip tracked changes, colour,<br/>guidance paragraphs]
+    end
+
+    SESS --> P0
+    NORM --> PAR{Phase 1<br/>Parallel analysis}
+
+    subgraph DET["Deterministic analysis"]
+        VAL[apa7_validator.validate<br/>APA margins/spacing/fonts/<br/>headings/title-page rules]
+        REF[reference_checker.check_and_report<br/>parse refs · query CrossRef API<br/>· cached verification]
+    end
+
+    PAR --> VAL
+    PAR --> REF
+
+    subgraph AI["AI Services"]
+        PB[prompt_builder<br/>APA system + user prompts] --> LLM[OpenAI call_llm_json<br/>editorial review notes<br/>false-positive verdicts]
+    end
+
+    VAL --> ERS[run_editorial_review]
+    REF --> ERS
+    ERS --> PB
+
+    subgraph ASM["Phase 3 · Assembly"]
+        GEN[generate_commented_docx<br/>validator + ref + LLM comments]
+        APA[build_edited_document<br/>APA title-page/headings/<br/>spacing tracked changes]
+        DEDUP[duplicate comment removal<br/>+ normalisation summary]
+    end
+
+    LLM --> GEN
+    VAL --> GEN
+    REF --> GEN
+    GEN --> APA
+    APA --> DEDUP
+
+    subgraph CORR["Sequential correction passes<br/>shared tracked-change ID counter"]
+        direction TB
+        H[headings] --> SP[spelling variant] --> NW[number-word] --> AB[abbreviations]
+        AB --> SC[spell check] --> AC[acronyms] --> DC[decimals]
+        DC --> CO[sentence coherence] --> GR[contingent grammar] --> CAP[caption APA 7]
+        CAP --> TN[table N notation] --> TS[table boundaries] --> TK[table keep-together]
+        TK --> TP[table page breaks] --> APX[appendix labelling]
+    end
+
+    DEDUP --> CORR
+
+    subgraph REFS["Reference cluster · ordered"]
+        direction TB
+        RF[APA 7 format rewrites<br/>tracked changes] --> DOI[CrossRef DOI hyperlinks]
+        DOI --> RI[hanging indent] --> FN[font normalisation<br/>APA-allowed default]
+        FN --> RO[alphabetical-order check]
+    end
+
+    CORR --> REFS
+
+    subgraph FIN["Finalisation"]
+        SRC[suspicious-ref comments] --> HL[URL hyperlinking]
+        HL --> MV[force All Markup view]
+        MV --> RQ[author-query renumbering]
+    end
+
+    REFS --> FIN
+
+    FIN --> DONE[(session done ·<br/>results merged into categories)]
+    DONE --> DL[/api/download<br/>reviewed .docx with<br/>comments + tracked changes/]
+
+    style AI fill:#e8f0fe,stroke:#4a86e8
+    style REFS fill:#e6f4ea,stroke:#34a853
+    style CORR fill:#fef7e0,stroke:#f9ab00
 ```
