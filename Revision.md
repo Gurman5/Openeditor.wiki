@@ -1,6 +1,6 @@
 [← Back to Home](Home)
 
-# OpenEditor — Developer Handbook (Proposed Revision)
+# OpenEditor - Handbook (Proposed Revision)
 
 > Documentation for the team building OpenEditor on top of the CopyBot codebase.
 > Covers the target architecture, the revised processing pipeline, the Track C/D
